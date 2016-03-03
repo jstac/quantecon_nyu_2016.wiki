@@ -1,0 +1,10 @@
+
+The current schedule:
+
+March 25: 
+April 1: Victoria on plot.ly
+April 8: Alberto Julia package Interpolations.jl
+April 15:
+April 22: Arnav on parallelization in Python, Pierre on parellelization in Julia
+April 29:
+May 6:
