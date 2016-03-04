@@ -1,6 +1,7 @@
 
 The current schedule:
 
+* March 11: Balint on pymc
 * March 25: 
 * April 1: Victoria on plot.ly
 * April 8: Alberto on Julia package Interpolations.jl
