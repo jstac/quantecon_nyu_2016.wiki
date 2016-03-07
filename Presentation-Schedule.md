@@ -7,5 +7,5 @@ The current schedule:
 * April 8: Alberto on Julia package Interpolations.jl
 * April 15: Ildebrando on Scikit learn
 * April 22: Arnav on parallelization in Python, Pierre on parellelization in Julia
-* April 29: Felipe on heterogeneous agents in continuous time
+* April 29: Felipe on heterogeneous agents in continuous time, Carlos on gadfly
 * May 6: James on dolo
