@@ -2,7 +2,7 @@
 The current schedule:
 
 * March 11: Balint on pymc
-* March 25: 
+* March 25: Tim on unit testing
 * April 1: Victoria on plot.ly
 * April 8: Alberto on Julia package Interpolations.jl, Juan on Julia versions of CompEcon toolbox
 * April 15: Ildebrando on Scikit learn, Daniel on machine learning
